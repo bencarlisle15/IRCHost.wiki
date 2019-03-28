@@ -1,4 +1,4 @@
-SCAHost is the host server for an IRC application.
+SCAHost is the host server for a chat application.
 It is intended on being very secure but I'm a college student, not a multi-billion dollar corporation.
 This application is intended for learning purposes and please do not use it in security-crucial situation.
 If you find a vulnerability please add it to the issues page.
